@@ -1,0 +1,9 @@
+# Smart E-Waste Segregation System - dependencies
+# Install with:  pip install -r requirements.txt
+#
+# Tkinter ships with standard CPython, so it is NOT listed here.
+# On some Linux distros you may also need the system package:
+#     sudo apt install python3-tk
+
+ttkbootstrap>=1.10.1
+matplotlib>=3.7.0
